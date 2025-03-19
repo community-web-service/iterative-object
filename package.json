@@ -1,32 +1,43 @@
 {
-	"name":"iterative-object",
-	"version":"0.0.1",
-	"description":"Class providing an object with iteration support and array methods.",
-	"homepage":"https://github.com/community-web-service/iterative-object",
-	"author":{
-		"name":"Robert Gaines",
-		"email":"rob@communitywebservice.com",
-		"url":"https://www.communitywebservice.com"
+	"name": "iterative-object",
+	"version": "0.0.2",
+	"description": "Class providing an object with iteration support and array methods.",
+	"homepage": "https://github.com/community-web-service/iterative-object",
+	"author": {
+		"name": "Robert Gaines",
+		"email": "rob@communitywebservice.com",
+		"url": "https://www.communitywebservice.com"
 	},
-	"license":"Apache-2.0",
-	"repository":{
-		"type":"git",
-		"url":"https://github.com/community-web-service/iterative-object"
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/community-web-service/iterative-object"
 	},
-	"bugs":{
-		"email":"rob@communitywebservice.com",
-		"url":"https://github.com/community-web-service/iterative-object/issues"
+	"bugs": {
+		"email": "rob@communitywebservice.com",
+		"url": "https://github.com/community-web-service/iterative-object/issues"
 	},
-	"directories":{
-		"doc":"./doc"
+	"directories": {
+		"doc": "./doc"
 	},
-	"main":"index.js",
-	"scripts":{
-		"test":"echo \"Error: no test specified\" && exit 1"
+	"main": "index.js",
+	"scripts": {
+		"coverage": "jest --verbose --coverage",
+		"docs": "jsdoc index.js -d ./docs/html && jsdoc2md index.js > ./docs/md/doc.md",
+		"lint": "jshint index.js",
+		"test": "jest --verbose --coverage",
+		"test:update": "jest --verbose --coverage --updateSnapshot",
+		"test:watch": "jest --verbose --watch"
 	},
-	"keywords":[
+	"keywords": [
 		"javascript",
 		"iteration",
 		"array"
-	]
+	],
+	"devDependencies": {
+		"jest": "^29.1.2",
+		"jshint": "^2.13.5",
+		"jsdoc": "^3.6.11",
+		"jsdoc-to-markdown": "^7.1.1"
+	}
 }
